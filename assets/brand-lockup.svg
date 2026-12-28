@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 60" width="340" height="60" role="img" aria-label="Fransites">
+  <rect x="0" y="8" width="44" height="44" rx="6" fill="#1b4332"/>
+  <path d="M10 38V18h8.2c4.6 0 7.4 2.4 7.4 6.3 0 2.6-1.3 4.6-3.6 5.6L27.8 38h-5.2l-4.8-7.4H14.8V38H10zm4.8-11.2h3.1c1.8 0 2.8-.9 2.8-2.4s-1-2.4-2.8-2.4h-3.1v4.8z" fill="#f4efe4"/>
+  <text x="56" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#1b4332">Fransites</text>
+  <text x="57" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#9a3412">Lancashire websites</text>
+</svg>
